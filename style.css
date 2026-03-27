@@ -1,0 +1,24 @@
+body{
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    color: white;
+    font-family: cursive;
+}
+a{
+    display: inline-block;   /* hace que se comporten como botón */
+    padding: 12px 20px;
+    margin: 8px;
+    background: white;
+    color: black;
+    text-decoration: none;   /* quita el subrayado */
+    border-radius: 10px;
+}
+/* pequeño efecto xd */
+a:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
